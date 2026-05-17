@@ -1,0 +1,73 @@
+PHẦN 2 - THỰC THI
+1. Mục tiêu của báo cáo
+
+Báo cáo này được xây dựng nhằm:
+
+Phân tích lựa chọn giữa SOAP và REST.
+Đưa ra giải pháp phù hợp cho từng hệ thống của công ty.
+Đảm bảo:
+Hiệu suất
+Bảo mật
+Khả năng mở rộng
+Tính ổn định
+Khả năng tích hợp lâu dài
+2. Phân tích và đề xuất cho hệ thống Legacy Core Banking
+Đặc điểm của hệ thống
+
+Hệ thống core banking hiện tại:
+
+Xử lý giao dịch tài chính quan trọng
+Yêu cầu độ an toàn rất cao
+Cần tính toàn vẹn dữ liệu tuyệt đối
+Phải hỗ trợ distributed transaction
+Tuân thủ các tiêu chuẩn tài chính quốc tế
+Đề xuất: Sử dụng SOAP
+Lý do lựa chọn SOAP
+a. Bảo mật mạnh mẽ
+
+SOAP hỗ trợ nhiều chuẩn bảo mật enterprise:
+WS-Security
+XML Encryption
+XML Signature
+SAML Authentication
+Điều này giúp:
+Bảo vệ dữ liệu giao dịch ngân hàng
+Đảm bảo message không bị chỉnh sửa
+Tăng độ tin cậy cho hệ thống tài chính
+SOAP phù hợp với môi trường yêu cầu bảo mật nghiêm ngặt như ngân hàng và tài chính.
+b. Hỗ trợ Distributed Transaction
+SOAP hỗ trợ:
+WS-AtomicTransaction
+WS-ReliableMessaging
+Điều này rất quan trọng vì:
+Giao dịch tài chính thường liên quan nhiều hệ thống
+Cần rollback nếu một bước thất bại
+Đảm bảo tính nhất quán dữ liệu
+REST không hỗ trợ mạnh phần transaction enterprise như SOAP.
+c. Chuẩn hóa contract rõ ràng
+SOAP sử dụng:
+WSDL (Web Service Description Language)
+Giúp:
+Xác định contract rõ ràng giữa các hệ thống
+Dễ tích hợp với hệ thống doanh nghiệp cũ
+Hạn chế sai khác dữ liệu
+Điều này phù hợp với các hệ thống legacy lâu năm.
+Nhược điểm của SOAP
+a. Hiệu suất thấp hơn REST
+SOAP sử dụng XML nên:
+Payload lớn
+Parsing chậm hơn JSON
+Tốn CPU và bộ nhớ hơn
+b. Độ phức tạp cao
+Việc phát triển SOAP cần:
+XML Schema
+WSDL
+Message Contract
+=> Làm tăng độ phức tạp khi phát triển và bảo trì.
+Kết luận cho Legacy System
+Khuyến nghị
+Công ty nên tiếp tục sử dụng SOAP cho hệ thống Core Banking vì:
+Độ bảo mật cao
+Hỗ trợ transaction mạnh
+Tính ổn định cao
+Phù hợp với tiêu chuẩn tài chính enterprise

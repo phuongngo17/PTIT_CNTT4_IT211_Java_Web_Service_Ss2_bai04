@@ -1,0 +1,14 @@
+| Hệ thống            | Đặc điểm                                                                        |
+| ------------------- | ------------------------------------------------------------------------------- |
+| Legacy Core Banking | Ổn định, giao dịch tài chính quan trọng, yêu cầu bảo mật và transaction cực cao |
+| Microservices mới   | Hiệu suất cao, mở rộng linh hoạt, phát triển nhanh                              |
+
+Phân tích SOAP cho hệ thống Legacy Core Banking
+Vì sao SOAP phù hợp?
+Hệ thống legacy banking có yêu cầu:
+Độ tin cậy cực cao
+Bảo mật nghiêm ngặt
+Distributed transaction
+Compliance tài chính quốc tế
+Audit & message integrity
+SOAP được thiết kế rất mạnh cho enterprise systems.
